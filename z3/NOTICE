@@ -1,0 +1,9 @@
+This port derives from the MIT-licensed zz9000eth driver in
+https://github.com/isoriano1968/amix-gate at c6dc447.
+That driver derives from Jussi Alanara's z3660eth work. Original copyright
+notices and module/LICENSE are preserved. The included SHA256 core and fixed-width type header also
+retains its original 2026 Jussi Alanara MIT notice.
+
+
+AMIX base/loader sources and generated kits are external dependencies,
+not redistributed stock headers or full system images.

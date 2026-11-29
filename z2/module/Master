@@ -1,0 +1,12 @@
+$modtype drv
+$class boot
+$match zorro:6d6e:03
+$majors c:58
+$unload never
+$param emulator:bool:0
+$param io:bool:0
+$param recover:bool:0
+$param offsettest:bool:0
+$param rxreplay:bool:0
+$desc ZZ9000 Z2 polled Ethernet zz0 local port
+zz9000eth zz9000eth
